@@ -52,3 +52,28 @@ do{
   console.log("%")
   j++
 }while(j<=9)
+
+  // Function 
+
+  function add(a,b){
+    return a*b;
+  }
+
+  let sum =add(33,52);
+  console.log(sum);
+
+  // function expression 
+
+  const divide = function(a,b){
+    return a/b;
+  }
+
+  console.log(divide(24,4))
+
+  // Arrow function
+  const subtract =(a,b) => {
+    return a-b;
+  };
+  console.log(subtract(33,43));
+
+  
