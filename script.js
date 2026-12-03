@@ -109,6 +109,7 @@ do{
     const even = num.filter(n => n % 2 === 0);
     console.log(even);
 
+    // array method for reduce
   // reduce: combines values
 const total = num.reduce((sum, n) => sum + n, 0);
 console.log(total);
