@@ -28,3 +28,16 @@ const updatedStudent = {
 };
 
 console.log(updatedStudent);
+
+// Array of Object
+// this is extremely important in real project
+
+const Arra=[
+  {1:"hello" , name: "game" ,age:51},
+  {2:"he" , name: "shaval" ,age :23},
+  { name: "suru" , age:43}
+];
+
+const adult = Arra.filter(Num=>Num.age>=21)
+console.log(Arra);
+console.log(adult);
