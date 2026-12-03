@@ -76,4 +76,39 @@ do{
   };
   console.log(subtract(33,43));
 
+  // arrays and object
+  // Array - is basically store the multiple values in one variable
+
+  const programming=["java" , "javascript" ,"python","c" ,"c++" ];
+
+  console.log(programming);
+  console.log(programming[0]);
+  console.log(programming[2]);
+
+  // methods
+  console.log(programming.length);
+  programming.push(5);
+  console.log(programming);
+
+  programming.pop(5);
+  console.log(programming);
+
+  console.log(programming.shift());
+  console.log(programming.unshift("C#"));
+  const fin=programming.find(n=>"python");
+  console.log(fin);
   
+    // map - transform each item 
+
+    let num =[3,2,4,2,44,35,2,3];
+    const doubled = num.map(n => n * 2);
+    console.log(doubled);
+
+//filter is used to make te filter in our array 
+
+    const even = num.filter(n => n % 2 === 0);
+    console.log(even);
+
+  // reduce: combines values
+const total = num.reduce((sum, n) => sum + n, 0);
+console.log(total);
