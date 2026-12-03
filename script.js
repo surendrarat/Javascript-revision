@@ -54,7 +54,7 @@ do{
 }while(j<=9)
 
   // Function 
-
+// normal function for understand about function 
   function add(a,b){
     return a*b;
   }
